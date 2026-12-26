@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Patrón estructural Harald Branje">
+  <defs>
+    <pattern id="hb-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1B6CA8" stroke-opacity="0.14" stroke-width="0.75"/>
+      <circle cx="0" cy="0" r="1.2" fill="#2484C8" fill-opacity="0.28"/>
+    </pattern>
+  </defs>
+  <rect width="240" height="240" fill="#F4F8FC"/>
+  <rect width="240" height="240" fill="url(#hb-grid)"/>
+  <line x1="80" y1="0" x2="80" y2="240" stroke="#0D1B2A" stroke-opacity="0.08" stroke-width="1"/>
+  <line x1="160" y1="0" x2="160" y2="240" stroke="#0D1B2A" stroke-opacity="0.08" stroke-width="1"/>
+  <rect x="80" y="114" width="80" height="12" fill="#2484C8" fill-opacity="0.12"/>
+</svg>
