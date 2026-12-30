@@ -1,17 +1,27 @@
-# BRAND BOOK OFICIAL — HARALD BRANJE (Edición 2.0)
+# BRAND BOOK OFICIAL — HARALD BRANJE (Edición 3.0)
 
 **Consultoría estratégica y soluciones digitales**  
-Puerto Montt, Chile · Atención remota  
-WhatsApp: `+56 9 6636 2642` · Correo: `haraldbranje@gmail.com`
+Soluciones digitales a medida · Desde Chile · Atención remota internacional  
+Base: Puerto Montt, Chile · Web: `https://haraldbranje.github.io/`  
+WhatsApp: `+56 9 6636 2642` · Correo: `haraldbranje@gmail.com`  
+Facebook: `https://www.facebook.com/HaraldBranjeCCD` · Instagram: `https://www.instagram.com/haraldbranjeccd/`
 
 ---
 
-## 1. Posicionamiento y propuesta de valor
+## 1. Posicionamiento, credenciales y voz de marca
 
-- **Titular oficial:** Entender lo que necesitas. Diseñar cómo resolverlo.
-- **Subtítulo:** Consultoría estratégica y soluciones digitales para negocios, profesionales y proyectos independientes.
-- **Definición:** Combino estrategia, creatividad y tecnología para transformar necesidades e ideas en soluciones concretas.
+- **Bajada principal (eyebrow):** Soluciones digitales a medida.
+- **Titular oficial:** Sitios web, captación digital y aplicaciones a medida. *(Titular editorial complementario: Entender lo que necesitas. Diseñar cómo resolverlo.)*
+- **Subtítulo:** Ayudo a negocios, profesionales y proyectos independientes a ordenar procesos, captar clientes y construir herramientas digitales concretas.
+- **Cobertura:** Desde Chile · Atención remota internacional (base operativa en Puerto Montt, Chile; trabajo 100% digital con clientes en Chile, Latinoamérica y España).
 - **Personalidad:** Profesional independiente, estratégica, analítica, creativa, tecnológica, cercana, clara, directa, confiable y resolutiva.
+- **Voz y tono ("tú"):** Todos los textos digitales hablan de **tú**, de forma directa, cercana y profesional — evitando fórmulas rígidas ("usted", "su negocio"), promesas exageradas o lenguaje de agencia masiva.
+
+### Credenciales verificadas
+- **15+ años** — Experiencia web y digital (*Desde 2009 gestionando sitios reales*).
+- **30+** — Soluciones y proyectos desarrollados (*Webs, apps, marca y contenido digital*).
+- **< 24 h** — Tiempo de respuesta directa (*Lunes a viernes*).
+- **100%** — Enfoque digital y trato directo (*Sin intermediarios*).
 
 ---
 
@@ -62,23 +72,83 @@ Este manual utiliza **exclusivamente** el archivo original proporcionado:
 
 ---
 
-## 6. Enfoque, capacidades y metodología
+## 6. Arquitectura de 9 servicios digitales y tarifas base (CLP)
 
-### Cuatro capacidades integradas
-1. **Estrategia y consultoría:** Diagnóstico, planificación, asesoría estratégica, organización de proyectos y definición de soluciones.
-2. **Soluciones digitales:** Sitios web, aplicaciones, herramientas personalizadas, sistemas de gestión, ERP y automatizaciones.
-3. **Contenido y comunicación digital:** Diseño, producción de contenido, identidad visual y recursos de comunicación.
-4. **Proyectos creativos y musicales:** Herramientas digitales, producción musical y soluciones para artistas y creadores independientes.
+Los valores base se publican en pesos chilenos (**CLP**). Al mostrar monedas extranjeras se aplican las reglas de conversión y redondeo comercial detalladas en la sección 7.
+
+| Nº | Servicio | Modalidad / Referencia base (CLP) |
+| :--- | :--- | :--- |
+| **01** | **Aplicaciones a Medida** *(destacado)* | 5 líneas con desarrollo desde `$105.000` a `$410.000 CLP` (ver detalle abajo) |
+| **02** | **Consultoría Estratégica y Planificación** | Diagnóstico inicial: **Gratis** · Sesión + informe: `$90.000` · Hoja de Ruta Integral: `$290.000` · Acompañamiento: `$150.000 / mes` · Programas 12/18/24 meses: a cotizar |
+| **03** | **Diseño Web** | 3 paquetes de pago único: Starter, Profesional y Premium (ver tabla) |
+| **04** | **Hosting & Dominio** | 6 planes anuales independientes de Solo Hosting (ver tabla) |
+| **05** | **Identidad de Marca / Branding digital** | Logo profesional: `$50.000` · Identidad completa: `$125.000` · Ordenar marca existente: `$80.000` |
+| **06** | **SEO & Google Ads** | Partida: `$62.000 / mes` (armado `$84.000`) · Crecimiento: `$104.000 / mes` (armado `$126.000`) · Competitivo: `15% inversión` (armado `$175.000`) · Google Business & Maps: `$75.000` · SEO orgánico: A cotizar *(pauta se paga directo a Google)* |
+| **07** | **Mantenimiento Web** | Mantención web: `$29.000 / mes` · Renovación web: `$150.000 / año` (opcional) |
+| **08** | **Redes Sociales / Contenido digital** | Piezas sueltas: desde `$5.000` · Plan mensual de contenido: desde `$80.000 / mes` · Gestión Meta Ads: desde `$50.000 / mes` *(ver condiciones)* |
+| **09** | **Asistente de WhatsApp / Automatizaciones** | Instalación: `$100.000` · Plan Básico: `$41.000 / mes` · Plan Negocio: `$69.000 / mes` |
+
+> **Condiciones de Redes Sociales / Contenido digital:** El cliente entrega fotografías y videos (sin grabación presencial), incluye 1 ronda de correcciones por entrega y anticipo para iniciar. Las tareas de administración (publicación, seguimiento e interacción) se definen expresamente en cada propuesta.
+
+### Aplicaciones a Medida — 5 líneas definitivas
+1. **Calculadoras y simuladores comerciales** — desde `$175.000 CLP` *(10 a 15 días hábiles)*
+2. **Sistemas de captura, OCR y flujos con IA** — desde `$105.000 CLP` *(7 a 12 días hábiles)*
+3. **Operación, stock y ventas en un solo tablero** — desde `$200.000 CLP` *(15 a 25 días hábiles)*
+4. **Espacios privados y utilidades a medida** — desde `$410.000 CLP` *(20 a 35 días hábiles)*
+5. **Micro-herramientas y utilidades rápidas** — desde `$105.000 CLP` *(5 a 10 días hábiles)*
+
+**Costos mensuales recurrentes opcionales (apps):**
+- Hosting y soporte de la app: `$20.000 CLP / mes`
+- Uso de Inteligencia Artificial (APIs y mantención IA): `$10.000 CLP / mes` *(cuando integra IA)*
+
+### Paquetes de Diseño Web (Pago único)
+| Plan | Valor base (CLP) | Entrega estimada | Alcance principal |
+| :--- | :--- | :--- | :--- |
+| **Starter** | `$50.000` | 5 a 7 días hábiles | Landing page de una página con contacto directo a WhatsApp y SEO básico |
+| **Profesional** *(recomendado)* | `$150.000` | 10 a 15 días hábiles | Sitio multi-página con vistas por servicio, portafolio, identidad base y SEO |
+| **Premium** | `$250.000` | 15 a 25 días hábiles | Sitio multi-página más un módulo o utilidad web a medida |
+
+### Planes anuales de Solo Hosting
+| Plan | Valor anual (CLP) | Perfil de uso |
+| :--- | :--- | :--- |
+| **Inicio** | `$19.000 / año` | Ideal para landing pages o sitios informativos livianos con bajo tráfico y correos esenciales. |
+| **Pyme** | `$35.000 / año` | Pensado para sitios corporativos de varias secciones, más espacio y mayor cantidad de correos corporativos. |
+| **Impulso** | `$84.000 / año` | Mayor velocidad y estabilidad para webs con tráfico constante, formularios o catálogos medianos. |
+| **Escala** | `$119.000 / año` | Recursos ampliados para tiendas online, reservas o sitios con alto flujo de visitas simultáneas. |
+| **Alto Rendimiento** | `$175.000 / año` | Capacidad superior para proyectos exigentes, múltiples sitios o aplicaciones web con mayor carga. |
+| **Dedicado** | `$245.000 / año` | Infraestructura prioritaria para operación crítica, alto volumen de tráfico y respaldo reforzado. |
+
+*Nota: El dominio se renueva aparte o según el plan elegido.*
 
 ### Metodología de 4 etapas
-1. **Entender:** Conocer el proyecto y detectar sus necesidades reales.
-2. **Analizar:** Identificar problemas, oportunidades y prioridades.
-3. **Planificar:** Definir una solución, alcance y hoja de ruta.
-4. **Desarrollar:** Construir e implementar lo acordado.
+1. **Entender:** Conocer tu proyecto y detectar sus necesidades reales.
+2. **Analizar:** Identificar cuellos de botella, oportunidades y prioridades.
+3. **Planificar:** Definir la solución adecuada, alcance y hoja de ruta.
+4. **Desarrollar:** Construir, probar e implementar lo acordado.
 
 ---
 
-## 7. Portafolio real verificado
+## 7. Multimoneda y redondeo comercial
+
+El sitio permite visualizar todos los valores publicados en **6 monedas** mediante un selector manual en la cabecera (con detección inicial según `navigator.language`, persistencia en `localStorage` y caché de tipos de cambio por 24 horas con tasas de respaldo configurables).
+
+- **Moneda base numérica:** `CLP` (pesos chilenos exactos enteros).
+- **Monedas soportadas:** `CLP`, `USD`, `EUR`, `MXN`, `ARS`, `COP`.
+- **Formato:** Sin decimales (`Intl.NumberFormat`), respetando etiquetas como `"desde"`, `"/ mes"` y `"/ año"`, sin alterar ítems `"A cotizar"` o `"Gratis"`.
+
+| Moneda | Regla de redondeo comercial |
+| :--- | :--- |
+| **CLP** | Entero exacto (sin redondeo comercial) |
+| **USD / EUR** | Múltiplos de `1` (si `< 20`) o múltiplos de `5` (si `≥ 20`) |
+| **MXN** | Múltiplos de `10` (si `< 200`) o múltiplos de `50` (si `≥ 200`) |
+| **ARS** | Múltiplos de `500` (si `< 10.000`) o múltiplos de `1.000` (si `≥ 10.000`) |
+| **COP** | Múltiplos de `1.000` |
+
+> **Aviso oficial:** *Valores referenciales convertidos desde CLP. La cotización final y la modalidad de pago/facturación se confirman al coordinar tu proyecto.*
+
+---
+
+## 8. Portafolio real verificado
 
 1. **Atlas Workspace** (`/assets/aistudio/atlas_39a99013.png`) — Centro de inteligencia operacional, finanzas y CRM unificado. React, TypeScript, Tailwind CSS y Firebase.
 2. **Sistema de Gestión de Faena** (`/assets/aistudio/sgf_51d7f426.png`) — Panel de control de terreno, cuadrillas y evidencias en tiempo real.
@@ -87,8 +157,11 @@ Este manual utiliza **exclusivamente** el archivo original proporcionado:
 
 ---
 
-## 8. Datos de contacto oficiales
+## 9. Datos de contacto y canales oficiales
 
+- **Sitio web oficial:** `https://haraldbranje.github.io/`
 - **Correo electrónico:** `haraldbranje@gmail.com`
 - **WhatsApp:** `+56 9 6636 2642` (`https://wa.me/56966362642`)
-- **Ubicación:** Puerto Montt, Chile · Atención remota
+- **Facebook:** `https://www.facebook.com/HaraldBranjeCCD`
+- **Instagram:** `https://www.instagram.com/haraldbranjeccd/`
+- **Cobertura:** Desde Chile · Atención remota internacional *(base en Puerto Montt, Chile)*
